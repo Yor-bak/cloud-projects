@@ -1,0 +1,91 @@
+# Sistema operativo
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Configuración local de editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Variables de entorno y credenciales locales
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+credentials.json
+service-account*.json
+.aws/
+
+# Python: entornos, cachés y empaquetado
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+.eggs/
+
+# Jupyter: conservar los notebooks, omitir sus checkpoints
+.ipynb_checkpoints/
+
+# JavaScript, Next.js y Expo
+node_modules/
+.next/
+.expo/
+.expo-shared/
+.turbo/
+.parcel-cache/
+.npm/
+*.tsbuildinfo
+web-build/
+out/
+
+# Resultados de compilación y pruebas
+build/
+dist/
+coverage/
+
+# Bases de datos locales
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Logs y temporales
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Copias automáticas de Blender; conservar .blend y .glb
+*.blend[0-9]
+*.blend[0-9][0-9]
